@@ -282,7 +282,7 @@
     * Tam giác cân, tam giác đều
     * Tam giác đồng dạng (các trường hợp đồng dạng của tam giác)
       * Tỉ số hai đường cao, tỉ số diện tích của hai tam giác đồng dạng
-      * Cặp tam giác đồng dạng và các đường/điểm tương ứng tạo các cặp tam giác đồng dạng mới (cặp tam giác tương ứng đồng dạng/đồng dạng tương ứng)
+      * Cặp tam giác đồng dạng và các đường/điểm tương ứng tạo các cặp tam giác đồng dạng mới (cặp tam giác tương ứng đồng dạng/tương ứng đồng dạng/đồng dạng tương ứng/tam giác phân đôi)
     * Định lý Thales
     * Tính chất đường phân giác của tam giác
     * Hệ thức lượng trong tam giác vuông
@@ -320,7 +320,7 @@
     * Tứ giác điều hòa, đường đối trung, điểm Dumpty, đường tròn Apollonius và các kết quả liên quan
   * Các phép biến hình:
     * Các phép dời hình: phép tịnh tiến, phép quay và phép đối xứng trục
-    * Phép vị tự, phép quay, phép vị tự quay và phép biến đổi đối song
+    * Phép vị tự, phép quay, phép vị tự quay (đồng dạng xoay, đồng dạng quay) và phép biến đổi đối song
   * Chứng minh các điểm thẳng hàng, các đường thẳng đồng quy
     * Đường thẳng Simson, đường thẳng Steiner, đường thẳng Euler
   * Chứng minh quan hệ song song, vuông góc giữa các đường thẳng
