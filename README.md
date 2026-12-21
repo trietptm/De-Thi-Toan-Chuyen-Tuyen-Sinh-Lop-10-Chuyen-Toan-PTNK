@@ -320,7 +320,7 @@
     * Tứ giác điều hòa, đường đối trung, điểm Dumpty, đường tròn Apollonius và các kết quả liên quan
   * Các phép biến hình:
     * Các phép dời hình: phép tịnh tiến, phép quay và phép đối xứng trục
-    * Phép vị tự, phép quay, phép vị tự quay (đồng dạng xoay, đồng dạng quay) và phép biến đổi đối song
+    * Phép vị tự, phép quay, phép vị tự quay (vị tự xoay, đồng dạng xoay/xoáy, đồng dạng quay, đồng dạng xoắn ốc, đồng dạng thuận có tâm, đồng dạng cùng hướng, đồng dạng bảo toàn hướng, phép co giãn quay, phép vị tự kết hợp quay cùng tâm) và phép biến đổi đối song
   * Chứng minh các điểm thẳng hàng, các đường thẳng đồng quy
     * Đường thẳng Simson, đường thẳng Steiner, đường thẳng Euler
   * Chứng minh quan hệ song song, vuông góc giữa các đường thẳng
